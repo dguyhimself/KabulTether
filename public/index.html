@@ -974,7 +974,7 @@
           <span class="low-fee-badge" data-i18n="lowFeeTag">Low Fee</span>
         </span>
       </div>
-      <span class="field-hint" data-i18n="paymentMethodBadge">Payment: HesabPay (0702799036)</span>
+      <span class="field-hint" data-i18n="paymentMethodBadge">Payment: HesabPay (0702799038)</span>
     </div>
 
     <!-- Social Proof Statistics Bar -->
@@ -1178,7 +1178,7 @@
             <div class="pay-detail-row">
               <div>
                 <div class="pay-detail-label" data-i18n="hesabNumberLabel">HesabPay Account Number</div>
-                <div class="pay-number-big tabular" id="hesabNumberDisplay">0702799036</div>
+                <div class="pay-number-big tabular" id="hesabNumberDisplay">0702799038</div>
               </div>
               <button type="button" class="copy-btn" id="copyNumberBtn" onclick="copyHesabNumber()" data-i18n="copyBtn">Copy</button>
             </div>
@@ -1281,7 +1281,7 @@
         <div class="review-card">
           <div class="review-stars">★★★★★</div>
           <p class="review-quote" data-i18n="reviewQuote">
-            "Sent AFN to 0702799036 via HesabPay and received 250 TRC20 USDT in less than 4 minutes. Super clean and low fee."
+            "Sent AFN to 0702799038 via HesabPay and received 250 TRC20 USDT in less than 4 minutes. Super clean and low fee."
           </p>
           <div class="review-author" data-i18n="reviewAuthor">
             — Ahmad R., Shahr-e-Naw, Kabul • Verified Buyer
@@ -1299,7 +1299,7 @@
         liveRateLabel: 'Live Rate:',
         commissionLabel: 'Commission:',
         lowFeeTag: 'Low Fee',
-        paymentMethodBadge: 'HesabPay: 0702799036 (AFN)',
+        paymentMethodBadge: 'HesabPay: 0702799038 (AFN)',
         statPaidLabel: 'Customers Paid',
         statUsdtLabel: 'USDT Transferred',
         statSpeedLabel: 'Avg. Delivery Time',
@@ -1363,7 +1363,7 @@
         minsAgo: 'm ago',
         hoursAgo: 'h ago',
         avgTimeVal: '~4 Min',
-        reviewQuote: '"Sent AFN to 0702799036 via HesabPay and received 250 TRC20 USDT in less than 4 minutes. Super clean and low fee."',
+        reviewQuote: '"Sent AFN to 0702799038 via HesabPay and received 250 TRC20 USDT in less than 4 minutes. Super clean and low fee."',
         reviewAuthor: '— Ahmad R., Shahr-e-Naw, Kabul • Verified Buyer',
         errAmount: 'Please enter a valid USDT amount within the allowed limits.',
         errWalletTrc: 'Please enter a valid TRC20 wallet address (starts with T, 34 characters).',
@@ -1377,7 +1377,7 @@
         liveRateLabel: 'نرخ لحظه‌ای:',
         commissionLabel: 'کمیشن:',
         lowFeeTag: 'کمیشن کم',
-        paymentMethodBadge: 'حساب‌پی: 207027929038 (افغانی)',
+        paymentMethodBadge: 'حساب‌پی: 0702799038 (افغانی)',
         statPaidLabel: 'مشتریان پرداخت‌شده',
         statUsdtLabel: 'مجموع تتر ارسالی',
         statSpeedLabel: 'میانگین زمان ارسال',
@@ -1441,7 +1441,7 @@
         minsAgo: ' دقیقه پیش',
         hoursAgo: ' ساعت پیش',
         avgTimeVal: '~۴ دقیقه',
-        reviewQuote: '«از طریق حساب‌پی به شماره 07027990238 پول فرستادم و ۲۵۰ تتر را در کمتر از ۴ دقیقه دریافت کردم. بسیار سریع و با کمیشن کم.»',
+        reviewQuote: '«از طریق حساب‌پی به شماره 0702799038 پول فرستادم و ۲۵۰ تتر را در کمتر از ۴ دقیقه دریافت کردم. بسیار سریع و با کمیشن کم.»',
         reviewAuthor: '— احمد ر.، شهرنو، کابل • خریدار تاییدشده',
         errAmount: 'لطفاً مقدار معتبر تتر در محدوده مجاز وارد کنید.',
         errWalletTrc: 'لطفاً آدرس معتبر شبکه TRC20 وارد کنید (با T شروع می‌شود، ۳۴ کاراکتر).',
@@ -1463,7 +1463,7 @@
         minUsdt: 5,
         maxUsdt: 5000,
         hesabPayAccountName: 'KabulTether Exchange',
-        hesabPayAccountNumber: '07027992038',
+        hesabPayAccountNumber: '0702799038',
       },
       currentOrder: null,
       pollTimer: null,
@@ -1644,7 +1644,7 @@
 
         document.getElementById('payExactAfn').textContent = `${state.currentOrder.afnTotal.toLocaleString()} AFN`;
         document.getElementById('payOrderId').textContent = state.currentOrder.id;
-        document.getElementById('hesabNumberDisplay').textContent = state.config.hesabPayAccountNumber || '07027299038';
+        document.getElementById('hesabNumberDisplay').textContent = state.config.hesabPayAccountNumber || '0702799038';
         document.getElementById('hesabAccountNameDisplay').textContent = state.config.hesabPayAccountName || 'KabulTether Exchange';
 
         goToStep(3);
@@ -1656,7 +1656,7 @@
     }
 
     function copyHesabNumber() {
-      const num = state.config.hesabPayAccountNumber || '07027929038';
+      const num = state.config.hesabPayAccountNumber || '0702799038';
       navigator.clipboard?.writeText(num);
       const btn = document.getElementById('copyNumberBtn');
       btn.textContent = t('copiedBtn');
@@ -1919,7 +1919,7 @@
           state.config = await res.json();
           document.getElementById('liveRateDisplay').textContent = `1 USDT = ${state.config.rateAfn} AFN`;
           document.getElementById('commissionDisplay').textContent = `${state.config.commissionPercent}%`;
-          document.getElementById('hesabNumberDisplay').textContent = state.config.hesabPayAccountNumber || '07022799038';
+          document.getElementById('hesabNumberDisplay').textContent = state.config.hesabPayAccountNumber || '0702799038';
           document.getElementById('hesabAccountNameDisplay').textContent = state.config.hesabPayAccountName || 'KabulTether Exchange';
         }
       } catch {
