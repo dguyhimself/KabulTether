@@ -18,7 +18,7 @@ const CONFIG = {
   maxUsdt: Number(process.env.MAX_USDT || 5000),
   fallbackUsdtAfnRate: Number(process.env.FALLBACK_RATE || 66.0),
   hesabPayAccountName: process.env.HESABPAY_NAME || 'KabulTether Exchange',
-  hesabPayAccountNumber: process.env.HESABPAY_NUMBER || '0702799038',
+  hesabPayAccountNumber: process.env.HESABPAY_NUMBER || '07027929038',
   adminKey: process.env.ADMIN_KEY || 'change-this-secret-key',
   rateCacheMs: 5 * 60 * 1000, // Refresh live rate every 5 minutes
 };
